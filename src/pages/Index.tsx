@@ -1,4 +1,10 @@
 
+// TODO: Implement secure Groq API integration with Supabase
+// - Store API key securely
+// - Set up authentication
+// - Implement error handling
+// - Add API call utilities
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { motion } from "framer-motion";
