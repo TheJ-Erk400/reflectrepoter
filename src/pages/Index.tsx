@@ -1,25 +1,17 @@
-
-// TODO: Implement secure Groq API integration with Supabase
-// - Store API key securely
-// - Set up authentication
-// - Implement error handling
-// - Add API call utilities
-
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import {
-  BarChart3,
-  Shield,
-  Webhook,
-  LineChart,
-  ArrowRight,
-  ExternalLink,
   Brain,
+  ArrowRight,
   Upload,
   PenTool,
-  Database
+  Database,
+  Github,
+  Twitter,
+  Linkedin,
+  Instagram
 } from "lucide-react";
 
 const Index = () => {
@@ -30,22 +22,28 @@ const Index = () => {
 
   return (
     <div className="min-h-screen">
-      {/* Hero Section */}
-      <section className="relative py-20 px-6 md:px-12 lg:px-24 overflow-hidden">
-        <div className="max-w-7xl mx-auto">
+      {/* Hero Section with Parallax */}
+      <section className="relative py-20 px-6 md:px-12 lg:px-24 overflow-hidden parallax" style={{
+        backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("/placeholder.svg")',
+        minHeight: '80vh',
+        display: 'flex',
+        alignItems: 'center'
+      }}>
+        <div className="max-w-7xl mx-auto text-white">
           <div className="text-center stagger-animation">
+            <img src="/placeholder.svg" alt="Level4Foe Framework Logo" className="mx-auto mb-8 logo" />
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
-              AI-Powered Security Reporting & Risk Analysis
+              Level4Foe Framework
             </h1>
-            <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8">
-              Ingest, analyze, and report on security data with our Groq AI-powered platform. Streamline vulnerability assessments and pentests while prioritizing risks with context-based scoring.
+            <p className="text-lg md:text-xl text-gray-200 max-w-2xl mx-auto mb-8">
+              Advanced Security Reporting & Risk Analysis Platform
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-foreground text-background hover:bg-foreground/90">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white">
                 Start Assessment
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
-              <Button size="lg" variant="outline">
+              <Button size="lg" variant="outline" className="text-white border-white hover:bg-white/10">
                 Try Thought Pad
                 <Brain className="ml-2 h-4 w-4" />
               </Button>
@@ -61,7 +59,6 @@ const Index = () => {
             Trusted by Security Teams Worldwide for AI-Powered Risk Assessment
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-items-center opacity-60">
-            {/* Replace with actual logos */}
             <div className="h-8 w-32 bg-muted-foreground/20 rounded"></div>
             <div className="h-8 w-32 bg-muted-foreground/20 rounded"></div>
             <div className="h-8 w-32 bg-muted-foreground/20 rounded"></div>
@@ -164,6 +161,40 @@ const Index = () => {
           </Button>
         </div>
       </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 text-white py-12 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <div>
+              <img src="/placeholder.svg" alt="Level4Foe Framework Logo" className="h-12 mb-4" />
+              <p className="text-gray-400">
+                Advanced security assessment and risk analysis platform
+              </p>
+            </div>
+            <div className="flex justify-start md:justify-end items-start space-x-6">
+              <a href="#" className="text-gray-400 hover:text-white">
+                <Github className="h-6 w-6" />
+              </a>
+              <a href="#" className="text-gray-400 hover:text-white">
+                <Twitter className="h-6 w-6" />
+              </a>
+              <a href="#" className="text-gray-400 hover:text-white">
+                <Linkedin className="h-6 w-6" />
+              </a>
+              <a href="#" className="text-gray-400 hover:text-white">
+                <Instagram className="h-6 w-6" />
+              </a>
+            </div>
+          </div>
+          <div className="border-t border-gray-800 pt-8">
+            <p className="text-center text-gray-400 text-sm">
+              © 2024 Level4Foe Framework. All rights reserved.<br />
+              All copyrights & trademarks of Snow Citty Solutions™ & GuardingUS.AI. INC™
+            </p>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 };

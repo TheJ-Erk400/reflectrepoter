@@ -11,14 +11,14 @@
     --card-foreground: 222.2 84% 4.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
-    --primary: 220 14% 96%;
-    --primary-foreground: 220.9 39.3% 11%;
-    --secondary: 220 14% 98%;
-    --secondary-foreground: 220.9 39.3% 11%;
+    --primary: 0 85% 60%;  /* Red */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 217 91% 60%;  /* Blue */
+    --secondary-foreground: 0 0% 100%;
     --muted: 220 14% 96%;
     --muted-foreground: 220 8.9% 46.1%;
-    --accent: 220 14% 96%;
-    --accent-foreground: 220.9 39.3% 11%;
+    --accent: 0 85% 60%;
+    --accent-foreground: 0 0% 100%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
     --border: 220 13% 91%;
@@ -36,6 +36,18 @@
     @apply bg-background text-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
   }
+}
+
+.parallax {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.logo {
+  width: 150px;
+  height: auto;
 }
 
 @keyframes slideUpAndFade {
