@@ -9,6 +9,7 @@ import ThoughtPad from "./pages/ThoughtPad";
 import DataUpload from "./pages/DataUpload";
 import RiskDashboard from "./pages/RiskDashboard";
 import Assessment from "./pages/Assessment";
+import Pricing from "./pages/Pricing";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -25,6 +26,7 @@ const App = () => (
           <Route path="/data-upload" element={<DataUpload />} />
           <Route path="/dashboard" element={<RiskDashboard />} />
           <Route path="/assessment" element={<Assessment />} />
+          <Route path="/pricing" element={<Pricing />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
