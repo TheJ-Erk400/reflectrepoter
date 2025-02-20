@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { motion } from "framer-motion";
@@ -182,7 +183,7 @@ const Index = () => {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
             <div>
-              <img src="/placeholder.svg" alt="Level4Foe Framework Logo" className="h-12 mb-4" />
+              <img src="/placeholder.svg" alt="ReFlectReporter Logo" className="h-12 mb-4" />
               <p className="text-gray-400">
                 Advanced security assessment and risk analysis platform
               </p>
@@ -204,7 +205,7 @@ const Index = () => {
           </div>
           <div className="border-t border-gray-800 pt-8">
             <p className="text-center text-gray-400 text-sm">
-              © 2024 Level4Foe Framework. All rights reserved.<br />
+              © 2024 ReFlectReporter. All rights reserved.<br />
               All copyrights & trademarks of Snow Citty Solutions™ & GuardingUS.AI. INC™
             </p>
           </div>
