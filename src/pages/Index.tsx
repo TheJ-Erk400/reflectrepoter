@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { motion } from "framer-motion";
@@ -28,13 +27,13 @@ const Index = () => {
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <h2 className="text-2xl font-bold text-white text-glow">ReFlectReporter</h2>
           <nav className="hidden md:flex space-x-6">
-            <a href="#" className="text-white/80 hover:text-white transition-colors">Features</a>
-            <a href="#" className="text-white/80 hover:text-white transition-colors">Pricing</a>
-            <a href="#" className="text-white/80 hover:text-white transition-colors">About</a>
-            <a href="#" className="text-white/80 hover:text-white transition-colors">Contact</a>
+            <a href="/features" className="text-white/80 hover:text-white transition-colors">Features</a>
+            <a href="/pricing" className="text-white/80 hover:text-white transition-colors">Pricing</a>
+            <a href="/about" className="text-white/80 hover:text-white transition-colors">About</a>
+            <a href="/contact" className="text-white/80 hover:text-white transition-colors">Contact</a>
           </nav>
-          <Button variant="outline" className="text-white border-white/20 hover:bg-white/10">
-            Get Started
+          <Button variant="outline" className="text-white border-white/20 hover:bg-white/10" asChild>
+            <a href="/pricing">Get Started</a>
           </Button>
         </div>
       </header>
@@ -55,13 +54,17 @@ const Index = () => {
               Advanced Security Reporting & Risk Analysis Platform
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white">
-                Start Assessment
-                <ArrowRight className="ml-2 h-4 w-4" />
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white" asChild>
+                <a href="/assessment">
+                  Start Assessment
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </a>
               </Button>
-              <Button size="lg" variant="outline" className="text-secondary border-secondary hover:bg-secondary/10">
-                Try Demo
-                <Brain className="ml-2 h-4 w-4" />
+              <Button size="lg" variant="outline" className="text-secondary border-secondary hover:bg-secondary/10" asChild>
+                <a href="/pricing">
+                  Try Demo
+                  <Brain className="ml-2 h-4 w-4" />
+                </a>
               </Button>
             </div>
           </div>
@@ -171,9 +174,11 @@ const Index = () => {
           <p className="text-lg text-muted-foreground mb-12 max-w-2xl mx-auto">
             See how our Groq AI integration can transform your security assessment workflow.
           </p>
-          <Button size="lg" className="bg-foreground text-background hover:bg-foreground/90">
-            Try Demo
-            <ArrowRight className="ml-2 h-4 w-4" />
+          <Button size="lg" className="bg-foreground text-background hover:bg-foreground/90" asChild>
+            <a href="/pricing">
+              Try Demo
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </a>
           </Button>
         </div>
       </section>
@@ -189,7 +194,7 @@ const Index = () => {
               </p>
             </div>
             <div className="flex justify-start md:justify-end items-start space-x-6">
-              <a href="#" className="text-gray-400 hover:text-white">
+              <a href="https://github.com/TheJ-Erk400/reflectrepoter" className="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer">
                 <Github className="h-6 w-6" />
               </a>
               <a href="#" className="text-gray-400 hover:text-white">
