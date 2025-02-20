@@ -11,13 +11,13 @@
     --card-foreground: 222.2 84% 4.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
-    --primary: 0 85% 60%;  /* Red */
-    --primary-foreground: 0 0% 100%;
-    --secondary: 217 91% 60%;  /* Blue */
+    --primary: 0 85% 45%;  /* Dark Red */
+    --primary-foreground: 0 0% 100%;  /* White */
+    --secondary: 210 100% 85%;  /* Baby Blue */
     --secondary-foreground: 0 0% 100%;
     --muted: 220 14% 96%;
     --muted-foreground: 220 8.9% 46.1%;
-    --accent: 0 85% 60%;
+    --accent: 210 100% 85%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
@@ -36,6 +36,12 @@
     @apply bg-background text-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
   }
+}
+
+.floating-header {
+  @apply fixed top-0 left-0 right-0 z-50 backdrop-blur-lg bg-white/10;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .parallax {
@@ -63,6 +69,12 @@
 
 .animate-slide-up {
   animation: slideUpAndFade 0.6s ease-out forwards;
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5),
+               0 0 20px rgba(255, 255, 255, 0.3),
+               0 0 30px rgba(255, 255, 255, 0.2);
 }
 
 .stagger-animation > * {

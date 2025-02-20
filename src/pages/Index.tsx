@@ -22,20 +22,35 @@ const Index = () => {
 
   return (
     <div className="min-h-screen">
+      {/* Floating Header */}
+      <header className="floating-header py-4 px-6">
+        <div className="max-w-7xl mx-auto flex justify-between items-center">
+          <h2 className="text-2xl font-bold text-white text-glow">ReFlectReporter</h2>
+          <nav className="hidden md:flex space-x-6">
+            <a href="#" className="text-white/80 hover:text-white transition-colors">Features</a>
+            <a href="#" className="text-white/80 hover:text-white transition-colors">Pricing</a>
+            <a href="#" className="text-white/80 hover:text-white transition-colors">About</a>
+            <a href="#" className="text-white/80 hover:text-white transition-colors">Contact</a>
+          </nav>
+          <Button variant="outline" className="text-white border-white/20 hover:bg-white/10">
+            Get Started
+          </Button>
+        </div>
+      </header>
+
       {/* Hero Section with Parallax */}
-      <section className="relative py-20 px-6 md:px-12 lg:px-24 overflow-hidden parallax" style={{
+      <section className="relative py-32 px-6 md:px-12 lg:px-24 overflow-hidden parallax" style={{
         backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("/placeholder.svg")',
-        minHeight: '80vh',
+        minHeight: '100vh',
         display: 'flex',
         alignItems: 'center'
       }}>
-        <div className="max-w-7xl mx-auto text-white">
+        <div className="max-w-7xl mx-auto text-white pt-16">
           <div className="text-center stagger-animation">
-            <img src="/placeholder.svg" alt="Level4Foe Framework Logo" className="mx-auto mb-8 logo" />
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
-              Level4Foe Framework
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 text-glow">
+              ReFlectReporter
             </h1>
-            <p className="text-lg md:text-xl text-gray-200 max-w-2xl mx-auto mb-8">
+            <p className="text-xl md:text-2xl text-secondary/90 max-w-2xl mx-auto mb-8">
               Advanced Security Reporting & Risk Analysis Platform
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -43,8 +58,8 @@ const Index = () => {
                 Start Assessment
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
-              <Button size="lg" variant="outline" className="text-white border-white hover:bg-white/10">
-                Try Thought Pad
+              <Button size="lg" variant="outline" className="text-secondary border-secondary hover:bg-secondary/10">
+                Try Demo
                 <Brain className="ml-2 h-4 w-4" />
               </Button>
             </div>
