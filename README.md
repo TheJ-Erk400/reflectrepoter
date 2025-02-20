@@ -1,69 +1,88 @@
-# Welcome to your Lovable project
 
-## Project info
+# ReFlectReporter 🛡️
 
-**URL**: https://lovable.dev/projects/fd8e6805-e41b-4dbf-8150-9de0d9c21afb
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Docker](https://img.shields.io/badge/Docker-Ready-blue)](https://docs.docker.com/get-docker/)
+[![PWA](https://img.shields.io/badge/PWA-Ready-brightgreen)](https://web.dev/progressive-web-apps/)
 
-## How can I edit this code?
+Advanced Security Reporting & Risk Analysis Platform powered by Groq AI.
 
-There are several ways of editing your application.
+## 🚀 Features
 
-**Use Lovable**
+- AI-Powered Security Analysis
+- Real-time Risk Assessment
+- Automated Report Generation
+- Groq AI Integration
+- PWA Support
+- Responsive Design
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/fd8e6805-e41b-4dbf-8150-9de0d9c21afb) and start prompting.
+## 🛠️ Quick Start
 
-Changes made via Lovable will be committed automatically to this repo.
+### Development
 
-**Use your preferred IDE**
+```bash
+# Install dependencies
+npm install
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+### Docker Deployment
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+# Build Docker image
+docker build -t reflectreporter .
 
-**Use GitHub Codespaces**
+# Run container
+docker run -p 80:80 reflectreporter
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 📱 PWA Testing
 
-## What technologies are used for this project?
+Our Progressive Web App is available for testing at [GitHub Pages](https://thej-erk400.github.io/reflectrepoter/).
 
-This project is built with .
+### Testing Checklist
+- ✅ Offline Support
+- ✅ Mobile Responsiveness
+- ✅ Push Notifications
+- ✅ App-like Experience
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 🔑 API Integration
 
-## How can I deploy this project?
+ReFlectReporter uses Groq AI for enhanced security analysis. Configure your API key through our secure environment management system.
 
-Simply open [Lovable](https://lovable.dev/projects/fd8e6805-e41b-4dbf-8150-9de0d9c21afb) and click on Share -> Publish.
+## 📦 Pricing Plans
 
-## I want to use a custom domain - is that possible?
+- 🎯 Free Demo (1 Report)
+- 💼 Work Plan
+- 🎓 School Plan
+- 🏢 Enterprise Plan
 
-We don't support custom domains (yet). If you want to deploy your project under your own domain then we recommend using Netlify. Visit our docs for more details: [Custom domains](https://docs.lovable.dev/tips-tricks/custom-domain/)
+## 🔒 Security
+
+- End-to-end encryption
+- Secure API handling
+- Regular security audits
+- GDPR compliant
+
+## 📄 License
+
+MIT License - see LICENSE file for details.
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create your feature branch
+3. Commit your changes
+4. Push to the branch
+5. Create a Pull Request
+
+## 🌐 Links
+
+- [Documentation](https://docs.reflectreporter.com)
+- [GitHub Pages Demo](https://thej-erk400.github.io/reflectrepoter/)
+- [Report Issues](https://github.com/TheJ-Erk400/reflectrepoter/issues)
+
+---
+© 2024 ReFlectReporter - Snow Citty Solutions™ & GuardingUS.AI. INC™
