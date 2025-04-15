@@ -1,29 +1,25 @@
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 222.2 84% 4.9%;
-    --foreground: 0 0% 100%;
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-    --primary: 0 85% 45%;  /* Dark Red */
-    --primary-foreground: 0 0% 100%;  /* Pure White */
-    --secondary: 210 100% 85%;  /* Baby Blue */
-    --secondary-foreground: 222.2 84% 4.9%;
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 210 100% 85%;  /* Baby Blue */
-    --accent-foreground: 222.2 84% 4.9%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 0 85% 45%;  /* Dark Red */
+    --background: 222.2 84% 4.9%;      /* Dark background */
+    --foreground: 0 0% 100%;            /* White text */
+    --card: 222.2 84% 8%;               /* Slightly lighter dark background for cards */
+    --card-foreground: 0 0% 98%;        /* Very light text for cards */
+    --primary: 0 85% 45%;               /* Dark Red */
+    --primary-foreground: 0 0% 100%;    /* White text on primary */
+    --secondary: 210 100% 70%;          /* Brighter Blue for better visibility */
+    --secondary-foreground: 222.2 84% 4.9%; /* Dark text on secondary */
+    --muted: 210 40% 20%;               /* Darker muted background */
+    --muted-foreground: 210 40% 80%;    /* Brighter muted text for contrast */
+    --accent: 210 100% 70%;             /* Bright accent color */
+    --accent-foreground: 222.2 84% 4.9%; /* Dark text on accent */
+    --destructive: 0 84.2% 60.2%;       /* Bright red for destructive actions */
+    --border: 214.3 31.8% 30%;          /* Darker border color */
+    --input: 214.3 31.8% 30%;           /* Darker input border */
+    --ring: 0 85% 45%;                  /* Dark Red ring color */
     --radius: 0.75rem;
   }
 }
