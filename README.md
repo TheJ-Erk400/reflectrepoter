@@ -38,15 +38,82 @@ docker build -t reflectreporter .
 docker run -p 80:80 reflectreporter
 ```
 
+## 📱 GitHub Pages Deployment
+
+The application is deployed and available for testing at [GitHub Pages](https://thej-erk400.github.io/reflectrepoter/).
+
+### Manual Deployment Steps
+
+1. Build the application with the correct base path:
+   ```bash
+   npm run build
+   ```
+
+2. Deploy to GitHub Pages manually:
+   ```bash
+   # Create a gh-pages branch
+   git checkout -b gh-pages
+
+   # Copy dist content
+   cp -r dist/* .
+   
+   # Add, commit and push
+   git add .
+   git commit -m "Deploy to GitHub Pages"
+   git push origin gh-pages
+   ```
+
+3. Configure GitHub Pages in your repository settings:
+   - Go to Settings > Pages
+   - Select the gh-pages branch as the source
+   - Save the changes
+
+### Automated GitHub Actions Workflow
+
+For automatic deployments, create a GitHub Actions workflow file:
+
+1. Create a file at `.github/workflows/deploy.yml`
+2. Add the following content:
+   ```yaml
+   name: Deploy to GitHub Pages
+   
+   on:
+     push:
+       branches:
+         - main
+   
+   jobs:
+     deploy:
+       runs-on: ubuntu-latest
+       steps:
+         - uses: actions/checkout@v3
+         - uses: actions/setup-node@v3
+           with:
+             node-version: 20
+         - run: npm ci
+         - run: npm run build
+         - name: Deploy to GitHub Pages
+           uses: peaceiris/actions-gh-pages@v3
+           with:
+             github_token: ${{ secrets.GITHUB_TOKEN }}
+             publish_dir: ./dist
+   ```
+
 ## 📱 PWA Testing
 
-Our Progressive Web App is available for testing at [GitHub Pages](https://thej-erk400.github.io/reflectrepoter/).
+Our Progressive Web App is available for testing and includes:
 
-### Testing Checklist
-- ✅ Offline Support
-- ✅ Mobile Responsiveness
-- ✅ Push Notifications
-- ✅ App-like Experience
+- ✅ Offline Support - Access key features without an internet connection
+- ✅ Mobile Responsiveness - Optimized for all device sizes
+- ✅ Push Notifications - Stay updated with security alerts
+- ✅ App-like Experience - Install on home screen for quick access
+
+### PWA Testing Checklist
+
+1. **Installation Test**: Try installing the app on your device
+2. **Offline Functionality**: Test the app with network disconnected
+3. **Responsive Layout**: Verify UI on different screen sizes
+4. **Performance**: Check load times and interactions
 
 ## 🔑 API Integration
 
